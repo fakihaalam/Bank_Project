@@ -1,0 +1,84 @@
+Project Summary
+Customer Engagement & Product Utilization Analytics for Retention Strategy
+Prepared for: European Central Bank (Unified Mentor)
+Prepared by: Fakiha Alam
+Date: 28 march 2026
+
+About This Project
+Banks collect a lot of customer data, but they often don't know which behaviors actually keep customers loyal. A customer might have a high salary or a large balance in their account, but that doesn't guarantee they will stay with the bank. They may leave because they are not engaged, don't use enough products, or don't feel connected to the bank.
+
+This project looks at customer churn from a different angle. Instead of just focusing on demographics like age or salary, we focused on how customers behave and how they use banking products. The goal was to find out what really keeps customers from leaving and to identify those who are silently at risk of churning.
+
+The Dataset We Used
+We used a dataset from Kaggle that contains information about 10,000 bank customers. The data includes details like their credit score, age, balance, how long they have been with the bank, how many products they use, whether they are active members, and whether they have left the bank or not.
+
+The main thing we wanted to predict was whether a customer had churned, which is shown in a column called "Exited" (where 1 means they left and 0 means they stayed).
+
+How We Did the Analysis
+First, we cleaned the data and made sure everything was consistent. Then we created four customer profiles based on their activity level and product usage:
+
+Active Engaged: Customers who are active and use 2 or more products.
+
+Inactive Disengaged: Customers who are not active and use only 1 product or none.
+
+Active Low-Product: Customers who are active but use only 1 product.
+
+Inactive High-Balance: Customers who are not active but have a high balance.
+
+We also created a metric called the Relationship Strength Index, or RSI. This is a score we calculated based on how many products a customer uses, whether they are active, whether they have a credit card, and how long they have been with the bank.
+
+What We Found
+1. Engagement Matters More Than Anything Else
+Customers who were active and engaged had a churn rate of only 8%. But customers who were inactive and disengaged had a churn rate of 65%. That means inactive customers are about 3 times more likely to leave the bank.
+
+2. Having 2 or 3 Products is the Best
+We found that customers who use 2 or 3 products have the lowest churn rate, which is about 7.5%. On the other hand, customers who use only one product have a churn rate of 27.7%. Interestingly, customers who use 4 or more products also have a high churn rate of 45%, which suggests that too many products can also be a problem.
+
+3. Having a High Balance Does Not Mean a Customer is Loyal
+We identified more than 800 customers who have a high balance but are inactive. Their churn rate is 42%, which is more than double the overall average of 20%. These are premium customers who are quietly at risk of leaving.
+
+4. Credit Card Owners Are More Loyal
+Customers who own a credit card have a churn rate of 18%, while those without a credit card have a 25% churn rate. That is a 7% difference, which shows that credit cards help keep customers around.
+
+Key Numbers at a Glance
+What We Measured	The Number
+Total Customers	10,000
+Overall Churn Rate	20.4%
+Active Engaged Customer Churn	8%
+Inactive Disengaged Customer Churn	65%
+Single Product Customer Churn	27.7%
+2-3 Product Customer Churn	7.5%
+High-Value Disengaged Customers	800+
+Their Churn Rate	42%
+Credit Card Holder Churn	18%
+What Banks Should Do
+Based on what we found, here are three main recommendations for banks:
+
+1. Focus on High-Value Disengaged Customers First
+There are over 800 customers who have a lot of money in their accounts but are not active. They are very likely to leave. The bank should call them personally, assign them a relationship manager, and offer them a premium credit card. This could save around 300 of these valuable customers.
+
+2. Sell a Second Product to Active One-Product Users
+There are 5,000 active customers who use only one product. They are loyal but could be even more loyal if they had another product. The bank should offer them a bundle like a savings account plus insurance or a credit card. This could lower their churn from 18% to 8%.
+
+3. Start a Loyalty Program for Multi-Product Customers
+Customers who already use 2 or more products are the most loyal. The bank should reward them with points for every transaction, give them exclusive benefits, and offer them referral rewards. This could increase retention by about 15%.
+
+The Dashboard We Built
+We also created an interactive dashboard using Streamlit. The dashboard is easy to use and shows:
+
+8 live metrics like total customers, churn rate, active members, and average balance
+
+Filters to look at specific groups by geography, gender, age, products, or activity
+
+Multiple charts showing churn by products, engagement level, geography, and more
+
+A list of high-risk customers that can be downloaded as a CSV file
+
+Practical recommendations based on real-time data
+
+To run the dashboard, you just need to type streamlit run app.py in the terminal.
+
+Final Thoughts
+This project shows that customer behavior and how deep their relationship is with the bank matter much more than their age, salary, or balance. A customer can have a lot of money but still leave if they are not engaged. On the other hand, an active customer with two or three products will probably stay for a long time.
+
+Banks should stop using generic retention strategies. Instead, they should focus on keeping customers engaged, selling the right number of products, and reaching out to those who are silently at risk before it is too late.
